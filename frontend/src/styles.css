@@ -1,0 +1,580 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #eef3f8;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.auth-layout {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(22, 119, 255, 0.14), transparent 32%),
+    radial-gradient(circle at 90% 80%, rgba(15, 118, 110, 0.14), transparent 30%),
+    #edf2f7;
+}
+
+.auth-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(420px, 0.8fr);
+  gap: 22px;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.auth-visual {
+  position: relative;
+  overflow: hidden;
+  min-height: 620px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 18px;
+  background: #0f172a;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.18);
+}
+
+.auth-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.88;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  padding: 44px;
+  color: #fff;
+  text-shadow: 0 1px 16px rgba(15, 23, 42, 0.4);
+}
+
+.hero-overlay .ant-typography {
+  color: #fff;
+}
+
+.hero-overlay p.ant-typography {
+  color: #dce6f2;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.hero-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.hero-kpis div {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.42);
+  padding: 14px;
+  backdrop-filter: blur(8px);
+}
+
+.hero-kpis strong,
+.hero-kpis span {
+  display: block;
+}
+
+.hero-kpis strong {
+  font-size: 28px;
+}
+
+.hero-kpis span {
+  margin-top: 4px;
+  color: #dce6f2;
+}
+
+.auth-panel {
+  display: grid;
+  align-content: center;
+  gap: 18px;
+}
+
+.auth-card {
+  border-radius: 16px;
+  box-shadow: 0 20px 44px rgba(15, 23, 42, 0.1);
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: #eef3f8;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: auto;
+  min-height: 72px;
+  gap: 18px;
+  padding: 12px 24px;
+  background: #101828;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.16);
+}
+
+.app-header .ant-typography {
+  margin: 0;
+  color: #fff;
+}
+
+.app-header .ant-typography-secondary {
+  color: #cbd5e1;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #22c55e;
+  color: #052e16;
+  font-size: 24px;
+}
+
+.clock-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  color: #fff;
+  padding: 0 12px;
+}
+
+.app-content {
+  width: min(1540px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 18px 0 34px;
+}
+
+.action-notice {
+  margin-bottom: 14px;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.action-notice.loading {
+  border-color: #91caff;
+  background: #f0f7ff;
+}
+
+.action-notice.success {
+  border-color: #b7eb8f;
+  background: #f6ffed;
+}
+
+.action-notice.error {
+  border-color: #ffa39e;
+  background: #fff2f0;
+}
+
+.action-notice .ant-alert-message {
+  margin-bottom: 2px;
+}
+
+.action-notice .ant-typography {
+  margin: 0;
+}
+
+.main-tabs > .ant-tabs-nav {
+  margin-bottom: 18px;
+}
+
+.overview-hero,
+.demo-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  overflow: hidden;
+  border-radius: 18px;
+  background:
+    linear-gradient(115deg, rgba(16, 24, 40, 0.94), rgba(17, 94, 89, 0.82)),
+    url("/charging-station-hero.png") right center / cover;
+  color: #fff;
+  padding: 28px;
+}
+
+.overview-hero .ant-typography,
+.demo-banner .ant-typography {
+  color: #fff;
+}
+
+.overview-hero p.ant-typography,
+.demo-banner p.ant-typography {
+  max-width: 760px;
+  color: #dce6f2;
+}
+
+.metric-card {
+  border-radius: 16px;
+}
+
+.metric-head {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.metric-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  font-size: 22px;
+}
+
+.station-card,
+.chart-card {
+  height: 100%;
+  border-radius: 16px;
+}
+
+.station-visual {
+  display: grid;
+  grid-template-columns: 250px 110px minmax(0, 1fr);
+  gap: 18px;
+  min-height: 520px;
+}
+
+.waiting-zone,
+.visual-pile,
+.pile-panel,
+.waiting-card,
+.admin-pile-action {
+  border: 1px solid #dbe4ef;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.waiting-zone {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 16px;
+  background: #f7fafc;
+}
+
+.zone-title,
+.pile-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.vehicle-lane,
+.mini-queue {
+  display: grid;
+  gap: 10px;
+}
+
+.planned-queue {
+  display: grid;
+  gap: 8px;
+  border-top: 1px dashed #cbd5e1;
+  margin-top: 8px;
+  padding-top: 10px;
+}
+
+.dispatch-arrow {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 10px;
+  color: #1677ff;
+  font-weight: 700;
+}
+
+.dispatch-arrow .anticon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #e6f4ff;
+  font-size: 26px;
+}
+
+.pile-zone {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.visual-pile {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-height: 245px;
+  padding: 14px;
+}
+
+.visual-pile.fast,
+.pile-panel.fast {
+  box-shadow: inset 0 4px 0 #1677ff;
+}
+
+.visual-pile.trickle,
+.pile-panel.trickle {
+  box-shadow: inset 0 4px 0 #0f766e;
+}
+
+.visual-pile.fault,
+.pile-panel.fault {
+  background: #fff5f5;
+  box-shadow: inset 0 4px 0 #dc2626;
+}
+
+.charger-illustration {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 70px;
+}
+
+.charger-body {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 66px;
+  border-radius: 12px 12px 8px 8px;
+  background: linear-gradient(180deg, #f8fafc, #cbd5e1);
+  border: 2px solid #94a3b8;
+  color: #1677ff;
+  font-weight: 800;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+
+.charger-body span {
+  font-size: 11px;
+}
+
+.charger-cable {
+  width: 40px;
+  height: 28px;
+  border-right: 4px solid #334155;
+  border-bottom: 4px solid #334155;
+  border-radius: 0 0 18px 0;
+}
+
+.vehicle-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 64px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #fff;
+  padding: 9px;
+}
+
+.vehicle-card.active {
+  border-color: rgba(22, 163, 74, 0.42);
+  background: #effdf4;
+}
+
+.vehicle-card.compact {
+  min-height: 54px;
+}
+
+.car-shape {
+  position: relative;
+  flex: 0 0 auto;
+  width: 58px;
+  height: 30px;
+  border-radius: 17px 20px 10px 10px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--car-color) 72%, #fff), var(--car-color));
+  box-shadow: inset 0 -5px 0 rgba(15, 23, 42, 0.12);
+}
+
+.car-window {
+  position: absolute;
+  left: 19px;
+  top: 5px;
+  width: 24px;
+  height: 10px;
+  border-radius: 8px 10px 2px 2px;
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.wheel {
+  position: absolute;
+  bottom: -5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #0f172a;
+  border: 2px solid #64748b;
+}
+
+.wheel.left {
+  left: 9px;
+}
+
+.wheel.right {
+  right: 9px;
+}
+
+.vehicle-text {
+  display: grid;
+  min-width: 0;
+}
+
+.vehicle-text .ant-typography {
+  margin: 0;
+}
+
+.empty-lane {
+  display: grid;
+  place-items: center;
+  min-height: 52px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  color: #64748b;
+  background: #f8fafc;
+}
+
+.pie-wrap {
+  position: relative;
+}
+
+.pie-center {
+  position: absolute;
+  inset: 54px 0 auto;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.pie-center strong {
+  font-size: 28px;
+}
+
+.pie-center span {
+  color: #64748b;
+}
+
+.pile-panel {
+  height: 100%;
+  padding: 14px;
+}
+
+.pile-stats {
+  margin-top: 12px;
+}
+
+.queue-row {
+  display: grid;
+  gap: 6px;
+}
+
+.queue-row.planned {
+  opacity: 0.86;
+}
+
+.waiting-card {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.admin-pile-action {
+  display: grid;
+  gap: 12px;
+  height: 100%;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.admin-pile-action .pile-panel {
+  background: #fff;
+}
+
+.demo-banner {
+  background:
+    linear-gradient(115deg, rgba(16, 24, 40, 0.94), rgba(76, 29, 149, 0.75)),
+    url("/charging-station-hero.png") right center / cover;
+}
+
+.ant-card {
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+}
+
+.ant-table-wrapper .ant-table {
+  border-radius: 12px;
+}
+
+@media (max-width: 1100px) {
+  .auth-content,
+  .station-visual {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-panel {
+    align-content: start;
+  }
+
+  .dispatch-arrow {
+    min-height: 82px;
+  }
+}
+
+@media (max-width: 760px) {
+  .auth-content,
+  .app-content {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .auth-content {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-visual {
+    min-height: 520px;
+  }
+
+  .hero-overlay {
+    padding: 24px;
+  }
+
+  .hero-kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .app-header,
+  .overview-hero,
+  .demo-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pile-zone {
+    grid-template-columns: 1fr;
+  }
+}
